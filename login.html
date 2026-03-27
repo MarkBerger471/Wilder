@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WILDER Hydration</title>
+  <link rel="icon" type="image/png" href="https://www.wilder.co/cdn/shop/files/favicon_ab20b9d6-b5f7-4f53-8af9-aa8aabbfe853.png?crop=center&height=32&v=1753099254&width=32">
+  <style>
+    @font-face {
+      font-family: 'NeueEinstellung';
+      src: url('https://www.wilder.co/cdn/shop/files/NeueEinstellung-Regular.woff2?v=1740624258') format('woff2');
+      font-weight: 400; font-display: swap;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'NeueEinstellung', 'Inter', sans-serif;
+      background: #202324;
+      color: #FEFDF8;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .login-wrap {
+      text-align: center;
+      padding: 40px;
+      max-width: 400px;
+      width: 100%;
+    }
+    .login-logo {
+      width: 160px;
+      margin: 0 auto 48px;
+      filter: brightness(0) invert(1);
+    }
+    .login-title {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      opacity: 0.4;
+      margin-bottom: 32px;
+    }
+    .login-field {
+      position: relative;
+      margin-bottom: 20px;
+    }
+    .login-field input {
+      width: 100%;
+      padding: 16px 20px;
+      font-family: inherit;
+      font-size: 16px;
+      color: #FEFDF8;
+      background: rgba(254,253,248,0.06);
+      border: 1.5px solid rgba(254,253,248,0.12);
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .login-field input::placeholder { color: rgba(254,253,248,0.3); }
+    .login-field input:focus { border-color: #F9F149; }
+    .login-btn {
+      width: 100%;
+      padding: 16px;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #202324;
+      background: #F9F149;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    .login-btn:hover { background: #e8e040; }
+    .login-error {
+      color: #ff6b6b;
+      font-size: 13px;
+      margin-top: 12px;
+      display: none;
+    }
+    .login-error.show { display: block; }
+  </style>
+</head>
+<body>
+  <div class="login-wrap">
+    <img src="https://www.wilder.co/cdn/shop/files/logotype.png?v=1753099323&width=600" alt="WILDER" class="login-logo">
+    <p class="login-title">Enter password to continue</p>
+    <form id="loginForm">
+      <div class="login-field">
+        <input type="password" id="loginPw" placeholder="Password" autofocus>
+      </div>
+      <button type="submit" class="login-btn">Enter</button>
+      <p class="login-error" id="loginError">Incorrect password. Please try again.</p>
+    </form>
+  </div>
+  <script>
+    // Check if already authenticated
+    if (sessionStorage.getItem('wilder_auth') === 'true') {
+      window.location.replace('index.html');
+    }
+    document.getElementById('loginForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var pw = document.getElementById('loginPw').value;
+      if (pw === '555222555') {
+        sessionStorage.setItem('wilder_auth', 'true');
+        window.location.replace('index.html');
+      } else {
+        document.getElementById('loginError').classList.add('show');
+        document.getElementById('loginPw').value = '';
+        document.getElementById('loginPw').focus();
+      }
+    });
+  </script>
+</body>
+</html>

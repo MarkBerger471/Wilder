@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | WILDER Hydration</title>
+  <link rel="icon" type="image/png" href="https://www.wilder.co/cdn/shop/files/favicon_ab20b9d6-b5f7-4f53-8af9-aa8aabbfe853.png?crop=center&height=32&v=1753099254&width=32">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="../js/auth.js"></script>
+  <div class="announcement-bar"><a href="shop.html"><span>&#128170; Subscribe &amp; Save 25%</span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg></a></div>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav"><ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="training-club.html">Training Club</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sell-wilder.html">Sell Wilder</a></li>
+      </ul></nav>
+      <a href="../index.html" class="logo"><img src="https://www.wilder.co/cdn/shop/files/logotype.png?v=1753099323&width=600" alt="WILDER Hydration" /></a>
+      <div class="header-actions">
+        <button class="search-toggle" id="searchToggle" aria-label="Search"><svg width="18" height="19" fill="none" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 1 1 2.85 3.5a5.784 5.784 0 0 1 8.18 8.18m.26 1.12a6.78 6.78 0 1 1 .72-.7l5.4 5.4a.5.5 0 1 1-.71.7z" clip-rule="evenodd"/></svg></button>
+        <a href="#" class="account-link" aria-label="Log in"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 19" width="18" height="19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"/></svg></a>
+        <button class="cart-toggle" id="cartToggle" aria-label="Cart"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 40 40" width="22" height="22"><path fill="currentColor" fill-rule="evenodd" d="M15.75 11.8h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33L28.4 11.8zm0 1h-2.22l-.71 10.67a4 4 0 0 0 3.99 4.27h7.38a4 4 0 0 0 4-4.27l-.72-10.67h-2.22v.63a4.75 4.75 0 1 1-9.5 0zm8.5 0h-7.5v.63a3.75 3.75 0 1 0 7.5 0z"/></svg><span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+  <div class="search-overlay" id="searchOverlay"><div class="search-overlay-inner"><input type="text" placeholder="Search products..." class="search-input" /><button class="search-close">&times;</button></div></div>
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"><nav class="mobile-nav"><ul>
+    <li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="our-story.html">Our Story</a></li><li><a href="training-club.html">Training Club</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="sell-wilder.html">Sell Wilder</a></li>
+  </ul></nav></div>
+  <div class="cart-drawer" id="cartDrawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button class="cart-drawer-close">&times;</button></div><div class="cart-drawer-body"><p class="cart-empty">Your cart is empty</p><div class="cart-items"></div></div><div class="cart-drawer-footer"><div class="cart-total"><span>Total</span><span class="cart-total-price">&#3647;0</span></div><button class="btn btn-primary btn-full">Checkout</button></div></div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <main>
+    <div class="container">
+      <div class="page-hero">
+        <h1>Frequently Asked <em>Questions</em></h1>
+        <p>Everything you need to know about WILDER Hydration.</p>
+      </div>
+
+      <div class="page-content">
+        <div class="faq-list">
+          <h3 style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-lime); margin-bottom: 16px;">Using WILDER</h3>
+
+          <div class="faq-item">
+            <button class="faq-question">How do I mix and enjoy WILDER?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Mix one sachet with about 750 ml cold water. Shake or stir until dissolved. Best enjoyed chilled and sipped steadily for lasting hydration.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">When should I drink WILDER?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">First thing in the morning, 30-60 min before workouts, or anytime you need focus. Take before you feel depleted for the best results.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">How much WILDER can I drink per day?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Most people use 1-2 servings daily. Adjust based on sweat, activity, and diet. WILDER fills electrolyte gaps your meals may miss.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Will drinking WILDER break my fast?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">No. It's minimal calories and won't trigger an insulin response in most people. Works with most fasting routines unless you're extremely strict.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Is the salt in my normal diet enough for hydration?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Regular table salt lacks the mineral complexity needed. WILDER uses sodium tri-sodium citrate, plus potassium and magnesium, in the right ratios to hydrate effectively and support performance.</div>
+            </div>
+          </div>
+
+          <h3 style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-lime); margin: 32px 0 16px;">Ingredients &amp; Product Details</h3>
+
+          <div class="faq-item">
+            <button class="faq-question">What makes WILDER different?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Clean, sugar-free, built for Asia's tropical heat. Precise sodium, potassium, magnesium, and L-Theanine in every sachet. Amazing flavor, nothing unnecessary.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">What ingredients are in WILDER?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Real fruit extracts, sodium citrate and chloride, potassium, magnesium, L-Theanine, natural acids, stevia leaf extract, and a small amount of maltodextrin as a fruit extract carrier.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">What magnesium do you use?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">WILDER uses magnesium amino chelate for its higher absorption, gentler digestion, and more reliable cellular uptake compared to common magnesium forms.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Does WILDER contain any caffeine?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">No. WILDER is caffeine-free and uses electrolytes, L-Theanine, and real fruit flavors to hydrate and focus without stimulants.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Why is the sachet weight more than the electrolytes on the label?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">We list only the active electrolytes. The rest is fruit powder, natural sweeteners, and absorption enhancers. Every gram has a purpose.</div>
+            </div>
+          </div>
+
+          <h3 style="font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: var(--color-lime); margin: 32px 0 16px;">Shipping &amp; Orders</h3>
+
+          <div class="faq-item">
+            <button class="faq-question">Where does WILDER ship?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Anywhere in Thailand in about 2 business days, and to Singapore and Hong Kong in 4-5 business days. For distribution in other countries, contact us.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">When will I get my order?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Ships and delivers within about 2 business days in Thailand. On Sundays or public holidays, it may take a little longer.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">How do I track my WILDER order?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">You'll get an email with a tracking link once your order ships. If you don't see it, check your spam folder.</div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">Can I buy WILDER in stores?</button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes! WILDER is sold at over 300 top gyms, padel courts, and recovery centres throughout Thailand, including SuperSports locations, with ongoing wholesale expansion.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-newsletter">
+          <h3>Sign up to receive our newsletters</h3>
+          <p>Join our Newsletter and be the first to hear about our latest products and promotions!</p>
+          <form class="footer-newsletter-form" id="newsletterForm"><input type="email" placeholder="Enter email address..." required /><button type="submit" class="btn-green">Subscribe</button></form>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/drinkwilder/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.facebook.com/drinkwilder" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="https://www.youtube.com/@drinkwilder" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+            <a href="#" aria-label="LINE"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 5.81 2 10.5c0 4.01 3.18 7.36 7.47 8.26.29.06.68.19.78.44.09.22.06.57.03.79l-.13.74c-.04.22-.17.86.76.47s5.03-2.96 6.87-5.07C19.73 13.85 22 12.33 22 10.5 22 5.81 17.52 2 12 2z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Our Company</h4><ul><li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="our-story.html">Our Story</a></li><li><a href="training-club.html">Training Club</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="sell-wilder.html">Sell Wilder</a></li></ul></div>
+        <div class="footer-col"><h4>Resources</h4><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>Copyright 2025 Besoda Pte Ltd. All Rights Reserved</p><div class="footer-payment"><img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Bank-Icons.png?v=1752396662" alt="Payment Methods"></div></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>

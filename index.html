@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WILDER Performance Hydration &ndash; WILDER Hydration</title>
+  <meta name="description" content="Clean electrolytes formulated for high performance athletes and fitness enthusiasts. All natural, no sugar added and keto friendly salt based and mineral rich hydration.">
+  <meta property="og:site_name" content="WILDER Hydration">
+  <meta property="og:title" content="WILDER Performance Hydration">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="Clean electrolytes formulated for high performance athletes and fitness enthusiasts. All natural, no sugar added and keto friendly salt based and mineral rich hydration.">
+  <meta property="og:image" content="https://www.wilder.co/cdn/shop/files/Social-Preview.png?v=1736823301">
+  <link rel="icon" type="image/png" href="https://www.wilder.co/cdn/shop/files/favicon_ab20b9d6-b5f7-4f53-8af9-aa8aabbfe853.png?crop=center&height=32&v=1753099254&width=32">
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Albert+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <script src="js/auth.js"></script>
+
+  <!-- 1. Announcement Bar -->
+  <div class="announcement-bar">
+    <a href="pages/shop.html">
+      <span>&#128170; Subscribe &amp; Save 25%</span>
+      <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10">
+        <path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- 2. Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav"><ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/shop.html">Shop</a></li>
+        <li><a href="pages/our-story.html">Our Story</a></li>
+        <li><a href="pages/training-club.html">Training Club</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/sell-wilder.html">Sell Wilder</a></li>
+      </ul></nav>
+      <a href="index.html" class="logo"><img src="https://www.wilder.co/cdn/shop/files/logotype.png?v=1753099323&width=600" alt="WILDER Hydration" /></a>
+      <div class="header-actions">
+        <button class="search-toggle" id="searchToggle" aria-label="Search"><svg width="18" height="19" fill="none" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 1 1 2.85 3.5a5.784 5.784 0 0 1 8.18 8.18m.26 1.12a6.78 6.78 0 1 1 .72-.7l5.4 5.4a.5.5 0 1 1-.71.7z" clip-rule="evenodd"/></svg></button>
+        <a href="#" class="account-link" aria-label="Log in"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 19" width="18" height="19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"/></svg></a>
+        <button class="cart-toggle" id="cartToggle" aria-label="Cart"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 40 40" width="22" height="22"><path fill="currentColor" fill-rule="evenodd" d="M15.75 11.8h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33L28.4 11.8zm0 1h-2.22l-.71 10.67a4 4 0 0 0 3.99 4.27h7.38a4 4 0 0 0 4-4.27l-.72-10.67h-2.22v.63a4.75 4.75 0 1 1-9.5 0zm8.5 0h-7.5v.63a3.75 3.75 0 1 0 7.5 0z"/></svg><span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-overlay-inner">
+      <input type="text" placeholder="Search products..." class="search-input" />
+      <button class="search-close">&times;</button>
+    </div>
+  </div>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay">
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pages/shop.html">Shop</a></li>
+        <li><a href="pages/our-story.html">Our Story</a></li>
+        <li><a href="pages/training-club.html">Training Club</a></li>
+        <li><a href="pages/faq.html">FAQ</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+        <li><a href="pages/sell-wilder.html">Sell Wilder</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- Cart Drawer -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer-header">
+      <h3>Your Cart</h3>
+      <button class="cart-drawer-close">&times;</button>
+    </div>
+    <div class="cart-drawer-body">
+      <p class="cart-empty">Your cart is empty</p>
+      <div class="cart-items"></div>
+    </div>
+    <div class="cart-drawer-footer">
+      <div class="cart-total"><span>Total</span><span class="cart-total-price">&#3647;0</span></div>
+      <button class="btn btn-primary btn-full">Checkout</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- 3. Hero Section -->
+  <section class="wmh-hero">
+    <picture class="wmh-img">
+      <source media="(max-width: 767px)" srcset="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Hero_Pineapple-mobile.jpg?v=1772608009">
+      <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Hero_Pineapple.jpg?v=1772597505" alt="WILDER Electrolyte">
+    </picture>
+    <div class="wmh-overlay"></div>
+    <div class="wmh-content">
+      <span class="wmh-eyebrow">500,000+ Servings Shipped</span>
+      <div class="wmh-stars">
+        <div class="wmh-stars-icons">
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <span class="wmh-stars-text">4.9 &middot; 2,400+ reviews</span>
+      </div>
+      <p class="wmh-title">You have a<br><em>hydration</em><br>problem.<br>WILDER<br>fixes it.</p>
+      <p class="wmh-sub">Fast Hydration. Zero Added Sugar.<br>Built For Asia's Extreme Heat.</p>
+      <a class="wmh-cta" href="pages/shop.html">Save up to 25% + Free Shipping</a>
+    </div>
+  </section>
+
+  <!-- Marketplace Buttons -->
+  <div class="wmh-marketplace">
+    <a href="https://shopee.co.th/shop/1608365241" target="_blank" style="background-image:url('https://www.wilder.co/cdn/shop/files/Shopping-shopee_5a6cf9c6-9c4c-4b47-8b37-878957be6e9c.png?v=1772531580')" aria-label="Shopee"></a>
+    <a href="https://www.lazada.co.th/shop/wilder-hydration" target="_blank" style="background-image:url('https://www.wilder.co/cdn/shop/files/Shopping-lazada_298929d1-3077-488c-8dde-d5e3f9d3c0e1.png?v=1772531685')" aria-label="Lazada"></a>
+    <a href="https://shop.line.me/@drinkwilder" target="_blank" style="background-image:url('https://www.wilder.co/cdn/shop/files/Shopping-line_02fb1680-c1fd-43cc-b81e-89e272560215.png?v=1772531721')" aria-label="LINE Shop"></a>
+  </div>
+
+  <!-- Featured Products -->
+  <section class="wfp-wrap">
+    <div class="wfp-inner">
+      <div class="wfp-grid">
+        <a href="pages/shop.html" class="wfp-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/CLEAR-peach.png?v=1756784264" alt="Peach">
+          <span class="wfp-label">Peach</span>
+        </a>
+        <a href="pages/shop.html" class="wfp-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/CLEAR-berry.png?v=1756784240" alt="Berry">
+          <span class="wfp-label">Berry</span>
+        </a>
+        <a href="pages/shop.html" class="wfp-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/CLEAR-yuzu.png?v=1756784212" alt="Yuzu">
+          <span class="wfp-label">Yuzu</span>
+        </a>
+        <a href="pages/shop.html" class="wfp-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Products.png?v=1768788016" alt="All Products">
+          <span class="wfp-label">All Products</span>
+        </a>
+        <a href="pages/shop.html" class="wfp-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/CLEAR-variety.png?v=1756784340" alt="Variety Pack">
+          <span class="wfp-label">Variety Pack</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Partner Brands Marquee -->
+  <section class="wpb-wrap">
+    <div class="wpb-header">
+      <p class="wpb-title">Premier brands trust <em>WILDER</em></p>
+    </div>
+    <div class="wpb-divider"></div>
+    <div class="wpb-marquee">
+      <div class="wpb-track">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/super-sport.png?v=1772605941" alt="Super Sport">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/nist-logo_copy.png?v=1772605941" alt="NIST">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Revrunner_copy.png?v=1772605941" alt="Rev Runner">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/bpc_logo_4abda03f-130a-4f8f-b6c8-8197a40acc65.png?v=1772605940" alt="BPC">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/pad_thai_padel.png?v=1772605940" alt="Pad Thai Padel">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/svgviewer-png-output_copy.png?v=1772605940" alt="F45 Training">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Pale0-Robbie.png?v=1772605940" alt="Paleo Robbie">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/training_ground_logo_d4d6a719-3ec4-4657-b391-7204141913f0.png?v=1772605940" alt="Training Ground">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/base_logo_fa998a79-7d99-4cd5-ad6b-80b3e2cc15a1.png?v=1772605940" alt="Base">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/rbsc_logo_b55dfd8d-f288-4fa7-98a4-1505e2191b74.png?v=1772605940" alt="RBSC">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/encore_logo_8bafbbdd-d48a-45e6-b278-02aa6cbebb18.png?v=1772605940" alt="Encore">
+        <!-- Duplicate for seamless loop -->
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/super-sport.png?v=1772605941" alt="Super Sport">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/nist-logo_copy.png?v=1772605941" alt="NIST">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Revrunner_copy.png?v=1772605941" alt="Rev Runner">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/bpc_logo_4abda03f-130a-4f8f-b6c8-8197a40acc65.png?v=1772605940" alt="BPC">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/pad_thai_padel.png?v=1772605940" alt="Pad Thai Padel">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/svgviewer-png-output_copy.png?v=1772605940" alt="F45 Training">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Pale0-Robbie.png?v=1772605940" alt="Paleo Robbie">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/training_ground_logo_d4d6a719-3ec4-4657-b391-7204141913f0.png?v=1772605940" alt="Training Ground">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/base_logo_fa998a79-7d99-4cd5-ad6b-80b3e2cc15a1.png?v=1772605940" alt="Base">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/rbsc_logo_b55dfd8d-f288-4fa7-98a4-1505e2191b74.png?v=1772605940" alt="RBSC">
+        <img class="wpb-logo" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/encore_logo_8bafbbdd-d48a-45e6-b278-02aa6cbebb18.png?v=1772605940" alt="Encore">
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Ingredients Section -->
+  <section class="wilder-ingredients">
+    <div class="wi-inner">
+      <div class="wi-header">
+        <span class="eyebrow">What's inside</span>
+        <h2>Not just hydration.<br><em>Clean</em> hydration.</h2>
+        <p>WILDER is the only electrolyte formulated specifically for athletes training in tropical heat. Clean science. Zero sugar. Nothing you don't need.</p>
+      </div>
+      <div class="ingredients-grid">
+        <div class="ingredient-card">
+          <div class="ingredient-icon">Na</div>
+          <h3>Sodium</h3>
+          <span class="ingredient-tagline">Fluid Balance</span>
+          <div class="ingredient-divider"></div>
+          <p>Your body loses more sodium through sweat than any other electrolyte. At 1000mg, WILDER replenishes what you actually lose, keeping muscles firing and fluids balanced.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">K</div>
+          <h3>Potassium</h3>
+          <span class="ingredient-tagline">Muscle Recovery</span>
+          <div class="ingredient-divider"></div>
+          <p>Potassium works alongside sodium to regulate muscle contractions and prevent cramping. More of it means faster recovery and less of that post-workout tightness.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">Mg</div>
+          <h3>Magnesium</h3>
+          <span class="ingredient-tagline">Energy Metabolism</span>
+          <div class="ingredient-divider"></div>
+          <p>Magnesium is involved in over 300 biochemical reactions, including the ones that turn food into energy. Low levels are linked to fatigue. We keep yours topped up.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">Lt</div>
+          <h3>L-Theanine</h3>
+          <span class="ingredient-tagline">Calm Focus</span>
+          <div class="ingredient-divider"></div>
+          <p>Found naturally in green tea, L-Theanine promotes calm, sustained focus without the jitters or crash. Not wired, just sharp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Subscription Perks -->
+  <section class="wp-wrap">
+    <div class="wp-inner">
+      <div class="wp-content">
+        <h2>Monthly subscription perks</h2>
+        <div class="wp-perk">
+          <div class="wp-perk-icon">&#128176;</div>
+          <div>
+            <h4>Save up to 25%</h4>
+            <p>More savings vs. a one-time purchase, every month.</p>
+          </div>
+        </div>
+        <div class="wp-perk">
+          <div class="wp-perk-icon">&#128230;</div>
+          <div>
+            <h4>Free shipping</h4>
+            <p>Every order delivered to your door at no extra cost.</p>
+          </div>
+        </div>
+        <div class="wp-perk">
+          <div class="wp-perk-icon">&#9889;</div>
+          <div>
+            <h4>Early access</h4>
+            <p>New flavors and event invites before they go live to everyone else.</p>
+          </div>
+        </div>
+        <div class="wp-perk">
+          <div class="wp-perk-icon">&#10004;</div>
+          <div>
+            <h4>Cancel anytime</h4>
+            <p>No lock-in, no commitments. Pause or cancel whenever you want.</p>
+          </div>
+        </div>
+        <a href="pages/shop.html" class="btn btn-primary" style="margin-top: 16px;">Save up to 25% + Free Shipping</a>
+      </div>
+      <div class="wp-slider">
+        <div class="wp-slider-track">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/25p-off.png?v=1772604828" alt="Save 25%" class="wp-slide active">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Order_2.png?v=1770006131" alt="Order Step 2" class="wp-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Oder_3.png?v=1770006107" alt="Order Step 3" class="wp-slide">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Order_4.png?v=1770006083" alt="Order Step 4" class="wp-slide">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Pricing Section -->
+  <section class="wilder-pricing">
+    <div class="wp-pricing-inner">
+      <div class="pricing-card featured">
+        <span class="pricing-badge yellow">Most Popular</span>
+        <h3>Subscribe &amp; Save</h3>
+        <p class="pricing-desc">30 sachets for a month of hydration, every month</p>
+        <div class="pricing-was">&#3647;1,590</div>
+        <div class="pricing-now">&#3647;1,200</div>
+        <div class="pricing-sub">Save 25% &middot; Only &#3647;40 per sachet</div>
+        <ul class="pricing-features">
+          <li>30 delicious sachets delivered monthly</li>
+          <li>Cancel anytime, no commitment</li>
+          <li>Exclusive subscriber-only perks</li>
+          <li>Free shipping on all orders</li>
+        </ul>
+        <a href="pages/shop.html" class="btn btn-primary btn-full">Save up to 25% + Free Shipping</a>
+      </div>
+      <div class="pricing-card">
+        <span class="pricing-badge gray">Try it First</span>
+        <h3>Buy Once</h3>
+        <p class="pricing-desc">Perfect for trying our new tropical flavor</p>
+        <div class="pricing-now">&#3647;1,590</div>
+        <div class="pricing-sub">&#3647;53 per sachet</div>
+        <ul class="pricing-features">
+          <li>30 servings of tropical goodness</li>
+          <li>Essential electrolytes and minerals</li>
+          <li>Zero sugar, natural flavors</li>
+          <li>Easy to carry fast hydration</li>
+        </ul>
+        <a href="pages/shop.html" class="btn btn-primary btn-full">Add to Cart</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Science Section -->
+  <section class="ws-wrap">
+    <div class="ws-inner">
+      <div class="ws-content">
+        <span class="eyebrow">Importance of hydration</span>
+        <h2 class="ws-title">The Science says salt.</h2>
+        <p class="ws-author">HM.D. Optimal Health &amp; Longevity &middot; Dr. Sinthu Kosasih</p>
+        <div class="ws-body">
+          <p>Not all sodium is built equal. Table salt aka sodium chloride, is the fast-hitting classic. It floods back into your system after a hard sweat, getting your muscles firing and your nerves snapping like they should.</p>
+          <p>Then there's sodium citrate. The smarter, smoother cousin. Paired with citric acid, it's easier on the gut and does something table salt can't, it buffers the acid that builds up when you're deep in the hurt locker, pushing back against cramps and the kind of fatigue that makes people quit. WILDER runs both. Because why settle for half the science when you can have all of it?</p>
+        </div>
+      </div>
+      <div class="ws-image">
+        <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/salt-3.png?v=1772551360" alt="Salt Science">
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Training Club Community -->
+  <section class="wtcc-wrap">
+    <div class="wtcc-inner">
+      <div class="wtcc-header">
+        <div class="wtcc-header-left">
+          <p class="wtcc-eyebrow">Bangkok &middot; Est. 2024</p>
+          <h2>WILDER<br>Training<br>Club</h2>
+        </div>
+        <div class="wtcc-header-right">
+          <p>Free to join, every Sunday. A community of 300+ athletes and fitness-curious people training together every week in Bangkok, plus extra sessions and brand collabs throughout the month. All levels welcome.</p>
+          <a href="#" class="btn btn-secondary">View Upcoming Sessions</a>
+        </div>
+      </div>
+      <div class="wtcc-grid">
+        <div class="wtcc-hero-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/1.3.26-64.jpg?v=1772554543" alt="WILDER Training Club">
+          <div class="wtcc-card-overlay">
+            <span class="wtcc-card-tag">Every Sunday</span>
+            <h3 class="wtcc-card-title">Show up. Work hard.</h3>
+          </div>
+        </div>
+        <div class="wtcc-feature-card">
+          <div class="wtcc-feat-icon">&#128197;</div>
+          <h4>Every Sunday + More</h4>
+          <p>A session every Sunday, plus extra sessions and brand collabs popping up throughout the month. All free, all open to everyone. Check the events calendar for what's coming up.</p>
+        </div>
+        <div class="wtcc-stats-card">
+          <div>
+            <div class="wtcc-stat-num">200+</div>
+            <div class="wtcc-stat-label">Sessions since 2024</div>
+          </div>
+          <div>
+            <div class="wtcc-stat-num">150-200</div>
+            <div class="wtcc-stat-label">Athletes every Sunday</div>
+          </div>
+          <div>
+            <div class="wtcc-stat-num">Free</div>
+            <div class="wtcc-stat-label">Always. No sign-up fee.</div>
+          </div>
+        </div>
+        <div class="wtcc-feature-card">
+          <div class="wtcc-feat-icon">&#128101;</div>
+          <h4>All Levels Welcome</h4>
+          <p>Whether you're chasing a PB or just getting started, Training Club is built for anyone serious about showing up. Competitive athletes and complete beginners train side by side every week.</p>
+        </div>
+        <div class="wtcc-small-card">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/23.11.25-12.jpg?v=1769398023" alt="WILDER Training Club">
+          <div class="wtcc-card-overlay">
+            <span class="wtcc-card-tag">Free to join</span>
+            <h3 class="wtcc-card-title">Your first session starts Sunday.</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Product Tabs -->
+  <section class="wpt-wrap">
+    <div class="wpt-inner">
+      <div class="wpt-nav" id="tabNav">
+        <label class="active" data-tab="tab-electrolytes">Electrolytes</label>
+        <label data-tab="tab-apparel">Apparel &amp; Gear</label>
+        <label data-tab="tab-faq">FAQ</label>
+      </div>
+
+      <div id="tab-electrolytes" class="wpt-tab-content" style="display: block;">
+        <div class="wpt-flavors">
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/slide-yuzu.png?v=1772562513" alt="Yuzu">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Yuzu</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/slide-peach.png?v=1772562512" alt="Peach">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Peach</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/slide-pineapple.png?v=1772562513" alt="Pineapple">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Pineapple</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/slide-strawberry.png?v=1772562512" alt="Strawberry">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Strawberry</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-apparel" class="wpt-tab-content">
+        <div class="wpt-flavors" style="grid-template-columns: repeat(3,1fr);">
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/14.12.25-52_6cf0ab2d-0d94-4c30-a8e7-42c8269c515c.jpg?v=1769398023" alt="Training Tank Top">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Training Tank Top</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/1080x1080-8_428e2e86-7e63-4eb7-a525-f813e70e7bd8.png?v=1762918223" alt="Bandana">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Bandana</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+          <a href="pages/shop.html" class="wpt-flavor-card">
+            <img class="wpt-flavor-img" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/1080x1080-4_990dbf0c-8fb3-40e7-ae9b-f2201f4558f5.png?v=1762336892" alt="Water Bottle">
+            <div class="wpt-flavor-body">
+              <span class="wpt-flavor-label">Water Bottle</span>
+              <span class="btn btn-secondary">Shop Now</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <div id="tab-faq" class="wpt-tab-content">
+        <div style="max-width: 700px;">
+          <div class="wpt-faq-item">
+            <input type="checkbox" class="wpt-faq-check" id="tfaq1">
+            <label class="wpt-faq-label" for="tfaq1">How do I use WILDER?</label>
+            <div class="wpt-faq-answer"><p>Mix one sachet into 400-600ml cold water. Shake or stir well. Best enjoyed chilled before, during, or after training.</p></div>
+          </div>
+          <div class="wpt-faq-item">
+            <input type="checkbox" class="wpt-faq-check" id="tfaq2">
+            <label class="wpt-faq-label" for="tfaq2">Why so much sodium?</label>
+            <div class="wpt-faq-answer"><p>In tropical heat athletes lose 2-3x more sodium through sweat. WILDER replaces what you actually lose with 1000mg sodium per sachet.</p></div>
+          </div>
+          <div class="wpt-faq-item">
+            <input type="checkbox" class="wpt-faq-check" id="tfaq3">
+            <label class="wpt-faq-label" for="tfaq3">Why no sugar?</label>
+            <div class="wpt-faq-answer"><p>The old assumption that sugar is required for hydration is outdated. WILDER uses sodium and electrolytes for absorption without the crash or empty calories.</p></div>
+          </div>
+          <div class="wpt-faq-item">
+            <input type="checkbox" class="wpt-faq-check" id="tfaq4">
+            <label class="wpt-faq-label" for="tfaq4">Can I use WILDER for everyday hydration, not just training?</label>
+            <div class="wpt-faq-answer"><p>Yes, many customers use WILDER daily for general hydration, focus, and energy. It's great for morning routines, travel, and hot days.</p></div>
+          </div>
+          <div class="wpt-faq-item">
+            <input type="checkbox" class="wpt-faq-check" id="tfaq5">
+            <label class="wpt-faq-label" for="tfaq5">Where can I buy WILDER in person?</label>
+            <div class="wpt-faq-answer"><p>WILDER is available in 275+ retail doors across Thailand including SuperSports, top gyms, padel courts, and recovery centres.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Athletes & Testimonials -->
+  <section class="wt-wrap">
+    <div class="wt-inner">
+      <div class="wt-header">
+        <p class="wt-eyebrow">Athletes &amp; Community</p>
+        <h2>Trusted by Thailand's <em>top performers</em></h2>
+      </div>
+      <div class="wt-grid">
+        <div class="wt-card">
+          <img class="wt-card-bg" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/gabe.jpg?v=1772605540" alt="Gabriel">
+          <div class="wt-card-overlay">
+            <span class="wt-card-name">Gabriel</span>
+            <span class="wt-card-sport">HYROX &amp; Obstacle Course Racing</span>
+            <p class="wt-card-quote">"Wilder has helped me stay hydrated and ready to give my all in training and races with essential minerals and sodium to prevent cramps!"</p>
+          </div>
+        </div>
+        <div class="wt-card">
+          <img class="wt-card-bg" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/jar.jpg?v=1772605797" alt="Jar">
+          <div class="wt-card-overlay">
+            <span class="wt-card-name">Jar</span>
+            <span class="wt-card-sport">Fitness &amp; Training</span>
+            <p class="wt-card-quote">"Wilder keeps me hydrated and performing well during my workouts. I've always been terrible at drinking enough water, but the tasty sugar-free flavors make it so much easier."</p>
+          </div>
+        </div>
+        <div class="wt-card">
+          <img class="wt-card-bg" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Simon1.jpg?v=1754461480" alt="Simon">
+          <div class="wt-card-overlay">
+            <span class="wt-card-name">Simon</span>
+            <span class="wt-card-sport">Functional Fitness</span>
+            <p class="wt-card-quote">"WILDER has been instrumental in ensuring I am fueled effectively for my training sessions, especially in Thailand's tropical weather and my longer, enduring workouts."</p>
+          </div>
+        </div>
+        <div class="wt-card">
+          <img class="wt-card-bg" src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Leroy.jpg?v=1754461500" alt="Leroy">
+          <div class="wt-card-overlay">
+            <span class="wt-card-name">Leroy</span>
+            <span class="wt-card-sport">Strength &amp; Conditioning</span>
+            <p class="wt-card-quote">"Hands down the most precise electrolytes that actually support cellular hydration, muscle contraction, and nervous system balance. Once you start using WILDER there is no going back."</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-newsletter">
+          <h3>Sign up to receive our newsletters</h3>
+          <p>Join our Newsletter and be the first to hear about our latest products and promotions!</p>
+          <form class="footer-newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter email address..." required />
+            <button type="submit" class="btn-green">Subscribe</button>
+          </form>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/drinkwilder/" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="https://www.facebook.com/drinkwilder" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@drinkwilder" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@drinkwilder" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.17v-3.48a4.85 4.85 0 01-3.58-1.42V6.69h3.58z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Our Company</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/shop.html">Shop</a></li>
+            <li><a href="pages/our-story.html">Our Story</a></li>
+            <li><a href="pages/training-club.html">Training Club</a></li>
+            <li><a href="pages/faq.html">FAQ</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+            <li><a href="pages/sell-wilder.html">Sell Wilder</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright 2025 Besoda Pte Ltd. All Rights Reserved</p>
+        <div class="footer-payment">
+          <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Bank-Icons.png?v=1752396662" alt="Payment Methods">
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

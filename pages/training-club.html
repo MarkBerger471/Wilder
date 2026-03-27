@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Training Club &ndash; WILDER Hydration</title>
+  <link rel="icon" type="image/png" href="https://www.wilder.co/cdn/shop/files/favicon_ab20b9d6-b5f7-4f53-8af9-aa8aabbfe853.png?crop=center&height=32&v=1753099254&width=32">
+  <link rel="stylesheet" href="../css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Albert+Sans:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --w-font: 'NeueEinstellung-Regular', 'Albert Sans', 'Inter', sans-serif;
+      --w-text: #202324;
+      --w-yellow: #F9F149;
+      --w-card: #faf7ed;
+      --w-border: #ede8da;
+      --w-bg: #FEFDF8;
+      --w-light: #FEFDF8;
+      --w-radius: 12px;
+      --w-green: #bbf949;
+      --w-green-hover: #a8e040;
+      --w-pad-h: clamp(24px, 5vw, 80px);
+    }
+
+    /* ══════════════════════════════════
+       HEADER OVERRIDE – transparent over hero
+       ══════════════════════════════════ */
+    .announcement-bar {
+      position: relative;
+      z-index: 1001;
+    }
+    .site-header {
+      position: absolute;
+      top: auto;
+      left: 0;
+      right: 0;
+      background: transparent;
+      z-index: 1000;
+    }
+    .site-header.scrolled {
+      position: sticky;
+      top: 0;
+      background: rgba(32,35,36,0.95);
+      box-shadow: 0 2px 20px rgba(0,0,0,0.2);
+    }
+    .site-header .main-nav a,
+    .site-header .header-actions button,
+    .site-header .header-actions a {
+      color: #fff;
+    }
+    .site-header .main-nav a:hover {
+      opacity: 0.6;
+    }
+    .site-header .main-nav a.active {
+      color: var(--w-yellow);
+    }
+    .site-header .logo img {
+      filter: brightness(0) invert(1);
+    }
+    .site-header.scrolled .logo img {
+      filter: brightness(0) invert(1);
+    }
+
+    /* ══════════════════════════════════
+       HERO
+       ══════════════════════════════════ */
+    .wbh-wrap {
+      font-family: var(--w-font);
+      background: var(--w-text);
+      position: relative;
+      overflow: hidden;
+    }
+    .wbh-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+    .wbh-bg img {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: none !important;
+      max-height: none !important;
+      object-fit: cover !important;
+      object-position: center 30% !important;
+      display: block !important;
+      opacity: 0.45;
+    }
+    .wbh-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(
+        to bottom,
+        rgba(32,35,36,0.00) 0%,
+        rgba(32,35,36,0.00) 50%,
+        rgba(32,35,36,0.45) 100%
+      );
+    }
+    .wbh-inner {
+      position: relative;
+      z-index: 2;
+      padding: clamp(140px, 16vw, 220px) var(--w-pad-h) clamp(56px, 7vw, 96px);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(32px, 4vw, 56px);
+    }
+    .wbh-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .wbh-label {
+      font-size: clamp(9px, 0.8vw, 11px);
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--w-yellow);
+      margin: 0;
+      padding: 0;
+    }
+    .wbh-content {
+      max-width: clamp(480px, 65vw, 860px);
+    }
+    .wbh-title {
+      font-size: clamp(40px, 6vw, 88px);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.0;
+      color: var(--w-light);
+      text-transform: uppercase;
+      margin: 0 0 clamp(16px, 2vw, 28px);
+      padding: 0;
+    }
+    .wbh-title em {
+      font-style: normal;
+      color: var(--w-yellow);
+    }
+    .wbh-desc {
+      font-size: clamp(14px, 1.2vw, 18px);
+      font-weight: 400;
+      line-height: 1.7;
+      color: rgba(254,253,248,0.85);
+      margin: 0;
+      padding: 0;
+      max-width: 520px;
+    }
+    .wbh-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--w-font);
+      font-size: clamp(12px, 0.9vw, 14px);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: var(--w-text);
+      background: var(--w-green);
+      padding: 16px 32px;
+      border-radius: 4px;
+      margin-top: clamp(24px, 3vw, 36px);
+      transition: background 0.2s ease;
+    }
+    .wbh-cta:hover {
+      background: var(--w-green-hover);
+      color: var(--w-text);
+    }
+    @media (max-width: 767px) {
+      .wbh-inner {
+        padding-top: clamp(56px, 14vw, 96px);
+        padding-bottom: clamp(40px, 10vw, 64px);
+        padding-left: 20px;
+        padding-right: 20px;
+      }
+    }
+
+    /* ══════════════════════════════════
+       BLOG GRID
+       ══════════════════════════════════ */
+    .wtc-blog-section {
+      font-family: var(--w-font);
+      padding: clamp(48px, 6vw, 80px) var(--w-pad-h);
+    }
+    .wtc-blog-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(16px, 2vw, 24px);
+      max-width: 1440px;
+      margin: 0 auto;
+    }
+    .wtc-post {
+      display: flex;
+      flex-direction: column;
+    }
+    .wtc-post-img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      border-radius: var(--w-radius);
+      margin-bottom: 16px;
+      background: var(--w-border);
+    }
+    .wtc-post-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+    .wtc-post:hover .wtc-post-img img {
+      transform: scale(1.04);
+    }
+    .wtc-post-date {
+      font-size: clamp(10px, 0.85vw, 12px);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--w-text);
+      opacity: 0.4;
+      margin: 0 0 8px;
+    }
+    .wtc-post-title {
+      font-size: clamp(16px, 1.4vw, 22px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--w-text);
+      margin: 0 0 8px;
+      padding: 0;
+    }
+    .wtc-post-title a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .wtc-post-title a:hover {
+      text-decoration: underline;
+      text-decoration-color: var(--w-yellow);
+      text-underline-offset: 4px;
+    }
+    .wtc-post-excerpt {
+      font-size: clamp(13px, 1vw, 15px);
+      font-weight: 400;
+      line-height: 1.65;
+      color: var(--w-text);
+      opacity: 0.6;
+      margin: 0 0 12px;
+      flex: 1;
+    }
+    .wtc-post-link {
+      font-size: clamp(12px, 0.9vw, 14px);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--w-text);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .wtc-post-link:hover {
+      color: var(--w-text);
+      opacity: 0.7;
+    }
+    .wtc-post-link svg {
+      width: 10px;
+      height: 10px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 1024px) {
+      .wtc-blog-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .wtc-blog-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body style="background:var(--w-bg);color:var(--w-text);">
+  <script src="../js/auth.js"></script>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar"><a href="shop.html"><span>&#128170; Subscribe &amp; Save 25%</span><svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 14 10"><path fill="currentColor" fill-rule="evenodd" d="M8.537.808a.5.5 0 0 1 .817-.162l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 1 1-.708-.708L11.793 5.5H1a.5.5 0 0 1 0-1h10.793L8.646 1.354a.5.5 0 0 1-.109-.546" clip-rule="evenodd"/></svg></a></div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="main-nav"><ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="our-story.html">Our Story</a></li>
+        <li><a href="training-club.html" class="active">Training Club</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="sell-wilder.html">Sell Wilder</a></li>
+      </ul></nav>
+      <a href="../index.html" class="logo"><img src="https://www.wilder.co/cdn/shop/files/logotype.png?v=1753099323&width=600" alt="WILDER Hydration" /></a>
+      <div class="header-actions">
+        <button class="search-toggle" id="searchToggle" aria-label="Search"><svg width="18" height="19" fill="none" viewBox="0 0 18 19"><path fill="currentColor" fill-rule="evenodd" d="M11.03 11.68A5.784 5.784 0 1 1 2.85 3.5a5.784 5.784 0 0 1 8.18 8.18m.26 1.12a6.78 6.78 0 1 1 .72-.7l5.4 5.4a.5.5 0 1 1-.71.7z" clip-rule="evenodd"/></svg></button>
+        <a href="#" class="account-link" aria-label="Log in"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 18 19" width="18" height="19"><path fill="currentColor" fill-rule="evenodd" d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35" clip-rule="evenodd"/></svg></a>
+        <button class="cart-toggle" id="cartToggle" aria-label="Cart"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 40 40" width="22" height="22"><path fill="currentColor" fill-rule="evenodd" d="M15.75 11.8h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33L28.4 11.8zm0 1h-2.22l-.71 10.67a4 4 0 0 0 3.99 4.27h7.38a4 4 0 0 0 4-4.27l-.72-10.67h-2.22v.63a4.75 4.75 0 1 1-9.5 0zm8.5 0h-7.5v.63a3.75 3.75 0 1 0 7.5 0z"/></svg><span class="cart-count">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Overlays -->
+  <div class="search-overlay" id="searchOverlay"><div class="search-overlay-inner"><input type="text" placeholder="Search products..." class="search-input" /><button class="search-close">&times;</button></div></div>
+  <div class="mobile-nav-overlay" id="mobileNavOverlay"><nav class="mobile-nav"><ul>
+    <li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="our-story.html">Our Story</a></li><li><a href="training-club.html">Training Club</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="sell-wilder.html">Sell Wilder</a></li>
+  </ul></nav></div>
+  <div class="cart-drawer" id="cartDrawer"><div class="cart-drawer-header"><h3>Your Cart</h3><button class="cart-drawer-close">&times;</button></div><div class="cart-drawer-body"><p class="cart-empty">Your cart is empty</p><div class="cart-items"></div></div><div class="cart-drawer-footer"><div class="cart-total"><span>Total</span><span class="cart-total-price">&#3647;0</span></div><button class="btn btn-primary btn-full">Checkout</button></div></div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <main>
+
+    <!-- ═══ HERO ═══ -->
+    <div class="wbh-wrap">
+      <div class="wbh-bg">
+        <img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/15_03_26_22.jpg?v=1773810507" alt="WILDER Training Club">
+      </div>
+      <div class="wbh-overlay"></div>
+      <div class="wbh-inner">
+        <div class="wbh-top">
+          <p class="wbh-label">WILDER Training Club</p>
+        </div>
+        <div class="wbh-content">
+          <p class="wbh-title">Join the<br><em>next session</em></p>
+          <p class="wbh-desc">A crew of movers, doers, and everyday athletes, all here to push further, go harder, and show up stronger than yesterday.</p>
+          <a href="https://luma.com/wilder" class="wbh-cta" target="_blank" rel="noopener">Find the next session &rarr;</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ EVENT BLOG GRID ═══ -->
+    <section class="wtc-blog-section">
+      <div class="wtc-blog-grid">
+
+        <!-- Post 1 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/22_03_26_96.jpg?v=1774412882&width=720" alt="The Afterparty" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-03-22">March 22, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">The Afterparty</a></h2>
+          <p class="wtc-post-excerpt">WILDER x HYROX After Party Race weekend doesn't end at the finish line. We took over TRIBE Sky Beach Bar...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 2 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/19.3.26_Pre_Dinner-6_dc0ebf98-fd83-4d8c-a1ac-ed5f5ea7d52b.jpg?v=1774410096&width=720" alt="Warm-up Session" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-03-19">March 19, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Warm-up Session</a></h2>
+          <p class="wtc-post-excerpt">Ahead of race day, we brought the community together for a simple pre HYROX meet up. Athletes and WTC members...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 3 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/15_03_26_22.jpg?v=1773811594&width=720" alt="Wilder Training Club" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-03-15">March 15, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Wilder Training Club</a></h2>
+          <p class="wtc-post-excerpt">This week's WILDER Training Club session was set in the smaller amphitheater at Benjakitti Park, which shifted the format a...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 4 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/08_03_26_66.jpg?v=1773314950&width=720" alt="Heading into Summer" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-03-08">March 8, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Heading into Summer</a></h2>
+          <p class="wtc-post-excerpt">Early start at Benjakitti Park with a focused WILDER Training Club session. Hot morning conditions and a strong crew to...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 5 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/01_03_26_50.jpg?v=1772702953&width=720" alt="Sun Kissed Sunday" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-03-01">March 1, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Sun Kissed Sunday</a></h2>
+          <p class="wtc-post-excerpt">Clear skies, warm sun, and a strong crew out at Benjakitti Park for another WILDER Training Club session. A simple...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 6 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/22.02.26_29.jpg?v=1772016096&width=720" alt="WTC x CRUCIBLE" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-02-22">February 22, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">WTC x CRUCIBLE</a></h2>
+          <p class="wtc-post-excerpt">This weekend we teamed up with Crucible for a special collaboration session. Focused programming, strong intensity, and a solid crew on...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 7 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/15.02.26_7.jpg?v=1772016096&width=720" alt="Double Weekend" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-02-15">February 15, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Double Weekend</a></h2>
+          <p class="wtc-post-excerpt">Back to the Park &mdash; 15 February The day after Valentine's, we were right back to our regular rhythm at...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 8 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/14.02.26_32.jpg?v=1772016096&width=720" alt="Wilder Valentine" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-02-14">February 14, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">Wilder Valentine</a></h2>
+          <p class="wtc-post-excerpt">Valentine's Day, the WILDER Way Single or not, over 300 strong showed up and did Valentine's Day the WILDER way....</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+        <!-- Post 9 -->
+        <div class="wtc-post">
+          <div class="wtc-post-img"><img src="https://www.wilder.co/cdn/shop/articles/08.02.26_82.jpg?v=1772016096&width=720" alt="WTC Feb 8th" loading="lazy"></div>
+          <p class="wtc-post-date"><time datetime="2026-02-08">February 8, 2026</time></p>
+          <h2 class="wtc-post-title"><a href="#">WTC Feb 8th</a></h2>
+          <p class="wtc-post-excerpt">Our 8 February session at Benjakitti Park we had a cool morning, steady pace, and a strong group showing up,...</p>
+          <a href="#" class="wtc-post-link">Read more <svg viewBox="0 0 256 512"><path d="M89.45 87.5l143.1 152c4.375 4.625 6.562 10.56 6.562 16.5c0 5.937-2.188 11.87-6.562 16.5l-143.1 152C80.33 434.1 65.14 434.5 55.52 425.4c-9.688-9.125-10.03-24.38-.9375-33.94l128.4-135.5l-128.4-135.5C45.49 110.9 45.83 95.75 55.52 86.56C65.14 77.47 80.33 77.87 89.45 87.5z"/></svg></a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-newsletter">
+          <h3>Sign up to receive our newsletters</h3>
+          <p>Join our Newsletter and be the first to hear about our latest products and promotions!</p>
+          <form class="footer-newsletter-form" id="newsletterForm"><input type="email" placeholder="Enter email address..." required /><button type="submit" class="btn-green">Subscribe</button></form>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/drinkwilder/" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg></a>
+            <a href="https://www.facebook.com/drinkwilder" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+            <a href="https://www.youtube.com/@drinkwilder" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+            <a href="https://www.tiktok.com/@drinkwilder" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46V13a8.28 8.28 0 005.58 2.17V11.7a4.84 4.84 0 01-3.77-1.78V6.69z"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Our Company</h4><ul><li><a href="../index.html">Home</a></li><li><a href="shop.html">Shop</a></li><li><a href="our-story.html">Our Story</a></li><li><a href="training-club.html">Training Club</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="sell-wilder.html">Sell Wilder</a></li></ul></div>
+        <div class="footer-col"><h4>Resources</h4><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Privacy</a></li><li><a href="#">Terms of Service</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>Copyright 2025 Besoda Pte Ltd. All Rights Reserved</p><div class="footer-payment"><img src="https://cdn.shopify.com/s/files/1/0904/7349/6855/files/Bank-Icons.png?v=1752396662" alt="Payment Methods"></div></div>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+  <script>
+  // Sticky header on scroll for transparent header pages
+  (function() {
+    var header = document.getElementById('siteHeader');
+    if (!header) return;
+    var bar = document.querySelector('.announcement-bar');
+    var barH = bar ? bar.offsetHeight : 0;
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > barH + 60) {
+        header.style.position = 'fixed';
+        header.style.top = '0';
+      } else {
+        header.style.position = '';
+        header.style.top = '';
+      }
+    }, { passive: true });
+  })();
+  </script>
+</body>
+</html>
